@@ -1,0 +1,39 @@
+{
+  "modelo": "MLP_TFLite",
+  "hardware": "Raspberry Pi Zero 2W",
+  "dataset": "Wine Quality",
+  "tarefa": "Classificação",
+  "tecnologia": "TensorFlow Lite",
+  "metrica_principal": "Acurácia",
+  "valor_metrica": 0.9814814814814815,
+  "tempo_inferencia_ms": 23.562908172607422,
+  "tempo_por_amostra_ms": 0.4363501513445819,
+  "throughput_amostras_s": 2291.737488616817,
+  "ram_mb": 306.3671875,
+  "ram_percent": 73.6,
+  "cpu_percent": 5.1,
+  "temp_antes_c": 60.686,
+  "temp_depois_c": 60.686,
+  "delta_temp_c": 0.0,
+  "amostras_teste": 54,
+  "tamanho_modelo_mb": 0.00826263427734375,
+  "metricas_por_classe": {
+    "class_0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "class_1": {
+      "precision": 1.0,
+      "recall": 0.9523809523809523,
+      "f1_score": 0.975609756097561
+    },
+    "class_2": {
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1_score": 0.967741935483871
+    }
+  },
+  "data_teste": "2025-11-05",
+  "timestamp": "20251105_124154"
+}

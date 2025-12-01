@@ -1,0 +1,44 @@
+{
+  "modelo": "KNN",
+  "hardware": "Raspberry Pi Zero 2W",
+  "dataset": "Iris",
+  "tarefa": "Classificação",
+  "metrica_principal": "Acurácia",
+  "valor_metrica": 0.9111111111111111,
+  "tempo_treino_s": 0.026726961135864258,
+  "tempo_inferencia_ms": 27.230024337768555,
+  "tempo_por_amostra_ms": 0.6051116519504124,
+  "throughput_amostras_s": 1652.587579129856,
+  "ram_mb": 249.10546875,
+  "ram_percent": 59.8,
+  "cpu_percent": 5.1,
+  "temp_antes_c": 59.072,
+  "temp_depois_c": 59.072,
+  "delta_temp_c": 0.0,
+  "amostras_treino": 105,
+  "amostras_teste": 45,
+  "features": 4,
+  "classes": 3,
+  "n_neighbors": 5,
+  "metric": "euclidean",
+  "weights": "uniform",
+  "erros_classificacao": 4,
+  "metricas_por_classe": {
+    "setosa": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "versicolor": {
+      "precision": 0.7894736842105263,
+      "recall": 1.0,
+      "f1_score": 0.8823529411764706
+    },
+    "virginica": {
+      "precision": 1.0,
+      "recall": 0.7333333333333333,
+      "f1_score": 0.8461538461538461
+    }
+  },
+  "data_teste": "2025-11-02"
+}
