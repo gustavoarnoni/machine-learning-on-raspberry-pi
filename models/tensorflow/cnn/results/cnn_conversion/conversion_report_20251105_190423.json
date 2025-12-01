@@ -1,0 +1,52 @@
+{
+  "modelo": "CNN",
+  "dataset": "MNIST",
+  "hardware": "Raspberry Pi 5",
+  "data": "2025-11-05",
+  "timestamp": "20251105_190423",
+  "tensorflow_version": "2.20.0",
+  "treinamento": {
+    "amostras_treino": 6000,
+    "amostras_teste": 1000,
+    "epochs": 10,
+    "batch_size": 32,
+    "tempo_s": 45.964590549468994,
+    "tempo_min": 0.7660765091578166
+  },
+  "arquitetura": {
+    "input_shape": [
+      28,
+      28,
+      1
+    ],
+    "conv1_filters": 32,
+    "conv2_filters": 64,
+    "dense_neurons": 128,
+    "dropout_rate": 0.5,
+    "total_params": 225034
+  },
+  "arquivos": {
+    "h5": {
+      "path": "models/saved_models/cnn_mnist_full.h5",
+      "size_mb": 2.61431884765625
+    },
+    "tflite": {
+      "path": "models/saved_models/cnn_mnist.tflite",
+      "size_mb": 0.22225189208984375,
+      "size_reduction_percent": 91.49866925034435
+    }
+  },
+  "acuracia": {
+    "original": 0.988,
+    "tflite": 0.99,
+    "diferenca": 0.0020000000000000018
+  },
+  "recursos": {
+    "ram_mb": 1610.765625,
+    "ram_percent": 20.0,
+    "cpu_percent": 0.0,
+    "temp_antes_c": 52.35,
+    "temp_depois_c": 63.35,
+    "delta_temp_c": 11.0
+  }
+}

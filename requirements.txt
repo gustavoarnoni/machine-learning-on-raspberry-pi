@@ -1,0 +1,22 @@
+# Dependências do Projeto TCC: Machine Learning em Dispositivos Embarcados
+# Python 3.11+
+
+# Bibliotecas fundamentais
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+tensorflow>=2.15.0
+
+# Monitoramento de sistema
+psutil>=5.9.0
+
+# Utilitários (geralmente já incluídos no Python)
+# pathlib - built-in
+# json - built-in
+# datetime - built-in
+# platform - built-in
+# time - built-in
+# gc - built-in
+

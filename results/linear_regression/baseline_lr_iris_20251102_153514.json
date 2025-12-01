@@ -1,0 +1,13 @@
+{
+  "dataset": "Iris",
+  "model": "Linear Regression",
+  "samples_train": 105,
+  "samples_test": 45,
+  "training_time": 0.0010633468627929688,
+  "inference_time": 0.0001373291015625,
+  "mse": 0.038665912378257894,
+  "r2_score": 0.9442318571467434,
+  "cpu_percent": 2.4,
+  "memory_mb": 1418.609375,
+  "temperature": 50.15
+}

@@ -1,0 +1,63 @@
+{
+  "modelo": "MLP",
+  "hardware": "Raspberry Pi 5",
+  "dataset": "Wine Quality",
+  "tarefa": "Classificação",
+  "metrica_principal": "Acurácia",
+  "valor_metrica": 0.9814814814814815,
+  "tempo_treino_s": 5.847750186920166,
+  "tempo_inferencia_ms": 136.96694374084473,
+  "tempo_por_amostra_ms": 2.5364248840897172,
+  "throughput_amostras_s": 394.2557125474994,
+  "ram_mb": 2586.984375,
+  "ram_percent": 32.1,
+  "cpu_percent": 7.3,
+  "temp_antes_c": 51.25,
+  "temp_depois_c": 51.8,
+  "delta_temp_c": 0.5499999999999972,
+  "amostras_treino": 124,
+  "amostras_teste": 54,
+  "features": 13,
+  "classes": 3,
+  "arquitetura": {
+    "input_layer": 13,
+    "hidden_layer_1": 64,
+    "dropout_1": 0.3,
+    "hidden_layer_2": 32,
+    "dropout_2": 0.3,
+    "output_layer": 3,
+    "total_params": 3075
+  },
+  "hiperparametros": {
+    "epochs": 50,
+    "batch_size": 32,
+    "optimizer": "adam",
+    "loss": "sparse_categorical_crossentropy"
+  },
+  "metricas_treinamento": {
+    "final_loss": 0.06753762811422348,
+    "final_val_loss": 0.10403911769390106,
+    "final_train_accuracy": 0.9797979593276978,
+    "final_val_accuracy": 0.9200000166893005,
+    "overfitting_diff_acc": 0.05979794263839722,
+    "overfitting_diff_loss": 0.03650148957967758
+  },
+  "metricas_por_classe": {
+    "class_0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "class_1": {
+      "precision": 1.0,
+      "recall": 0.9523809523809523,
+      "f1_score": 0.975609756097561
+    },
+    "class_2": {
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1_score": 0.967741935483871
+    }
+  },
+  "data_teste": "2025-10-25"
+}

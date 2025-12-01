@@ -1,0 +1,148 @@
+# TCC: Machine Learning em Dispositivos Embarcados
+# .gitignore
+
+# ============================================================================
+# Ambiente Virtual Python
+# ============================================================================
+venv/
+env/
+ENV/
+.venv/
+*.pyc
+
+# ============================================================================
+# Arquivos Python Compilados
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ============================================================================
+# Modelos Treinados (podem ser grandes)
+# ============================================================================
+# Descomente as linhas abaixo se não quiser versionar modelos treinados
+# models/**/saved_models/*.h5
+# models/**/saved_models/*.tflite
+# models/**/saved_models/*.pkl
+# models/**/saved_models/*.pb
+# models/**/saved_models/*.onnx
+
+# ============================================================================
+# Resultados de Testes
+# ============================================================================
+# Descomente se não quiser versionar resultados JSON
+# results/**/*.json
+# models/**/results/**/*.json
+
+# ============================================================================
+# Arquivos de Dados
+# ============================================================================
+# Descomente se os datasets forem muito grandes
+# datasets/**/*.csv
+# datasets/**/*.h5
+# datasets/**/*.npz
+# datasets/**/*.pkl
+
+# ============================================================================
+# IDEs e Editores
+# ============================================================================
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================================================
+# Arquivos do Sistema Operacional
+# ============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================================================
+# Arquivos Temporários e Logs
+# ============================================================================
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.cache
+
+# ============================================================================
+# Arquivos de Build e Distribuição
+# ============================================================================
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+wheels/
+pip-wheel-metadata/
+
+# ============================================================================
+# TensorFlow e Machine Learning
+# ============================================================================
+# TensorBoard
+logs/
+tensorboard_logs/
+
+# Checkpoints do TensorFlow
+checkpoints/
+*.ckpt
+*.ckpt.*
+
+# ============================================================================
+# Arquivos Específicos do Projeto
+# ============================================================================
+# Arquivos de configuração local (se houver)
+config.local.py
+.env
+.env.local
+
+# Arquivos de backup
+*.backup
+*.old
+
+# Arquivos de teste temporários
+test_outputs/
+temp/
+

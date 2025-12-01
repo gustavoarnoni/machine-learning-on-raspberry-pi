@@ -1,0 +1,49 @@
+{
+  "modelo": "Random Forest",
+  "hardware": "Raspberry Pi 5",
+  "dataset": "Wine Quality",
+  "tarefa": "Classificação",
+  "metrica_principal": "Acurácia",
+  "valor_metrica": 1.0,
+  "tempo_treino_s": 0.20885920524597168,
+  "tempo_inferencia_ms": 12.246847152709961,
+  "tempo_por_amostra_ms": 0.2267934657909252,
+  "throughput_amostras_s": 4409.298109681313,
+  "ram_mb": 1424.71875,
+  "ram_percent": 17.7,
+  "cpu_percent": 0.0,
+  "temp_antes_c": 51.25,
+  "temp_depois_c": 52.9,
+  "delta_temp_c": 1.6499999999999986,
+  "amostras_treino": 124,
+  "amostras_teste": 54,
+  "features": 13,
+  "classes": 3,
+  "n_estimators": 100,
+  "arvores_treinadas": 100,
+  "metricas_por_classe": {
+    "class_0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "class_1": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "class_2": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    }
+  },
+  "top_5_features": {
+    "alcohol": 0.16271453707343966,
+    "color_intensity": 0.15971900668395872,
+    "flavanoids": 0.15628344294168045,
+    "proline": 0.12408146153323467,
+    "hue": 0.11101871490496351
+  },
+  "data_teste": "2025-11-02"
+}

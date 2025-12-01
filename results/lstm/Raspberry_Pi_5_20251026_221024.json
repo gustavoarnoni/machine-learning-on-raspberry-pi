@@ -1,0 +1,46 @@
+{
+  "modelo": "LSTM",
+  "hardware": "Raspberry Pi 5",
+  "dataset": "AirPassengers",
+  "tarefa": "Previsão de Séries Temporais",
+  "metrica_principal": "MAE",
+  "valor_metrica": 38.35989831995081,
+  "mse": 2351.30986470022,
+  "rmse": 48.490306914889906,
+  "r2_score": 0.6298168609685721,
+  "mape_percent": 8.974354203280436,
+  "tempo_treino_s": 8.78817105293274,
+  "tempo_inferencia_ms": 189.25738334655762,
+  "tempo_por_amostra_ms": 7.00953271653917,
+  "throughput_amostras_s": 142.662862196288,
+  "ram_mb": 1791.359375,
+  "ram_percent": 22.2,
+  "cpu_percent": 0.0,
+  "temp_antes_c": 54.0,
+  "temp_depois_c": 53.45,
+  "delta_temp_c": -0.5499999999999972,
+  "total_registros": 144,
+  "sequencias_treino": 105,
+  "sequencias_teste": 27,
+  "seq_length": 12,
+  "arquitetura": {
+    "lstm_units": 32,
+    "dense_neurons": 16,
+    "total_params": 4897
+  },
+  "hiperparametros": {
+    "epochs": 50,
+    "batch_size": 8,
+    "optimizer": "adam",
+    "loss": "mse"
+  },
+  "metricas_treinamento": {
+    "final_loss": 0.0022304835729300976,
+    "final_val_loss": 0.008095099590718746,
+    "final_train_mae": 0.035470470786094666,
+    "final_val_mae": 0.08162132650613785,
+    "overfitting_diff_loss": 0.005864616017788649,
+    "overfitting_diff_mae": 0.04615085572004318
+  },
+  "data_teste": "2025-10-26"
+}

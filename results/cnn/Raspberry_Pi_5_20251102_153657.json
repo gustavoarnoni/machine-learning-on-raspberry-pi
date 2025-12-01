@@ -1,0 +1,100 @@
+{
+  "modelo": "CNN",
+  "hardware": "Raspberry Pi 5",
+  "dataset": "MNIST",
+  "tarefa": "Classificação",
+  "metrica_principal": "Acurácia",
+  "valor_metrica": 0.978,
+  "tempo_treino_s": 44.605106830596924,
+  "tempo_inferencia_ms": 384.34362411499023,
+  "tempo_por_amostra_ms": 0.38434362411499023,
+  "throughput_amostras_s": 2601.838399954344,
+  "ram_mb": 1753.1875,
+  "ram_percent": 21.7,
+  "cpu_percent": 57.1,
+  "temp_antes_c": 52.35,
+  "temp_depois_c": 65.55,
+  "delta_temp_c": 13.199999999999996,
+  "amostras_treino": 6000,
+  "amostras_teste": 1000,
+  "imagem_shape": [
+    28,
+    28,
+    1
+  ],
+  "classes": 10,
+  "arquitetura": {
+    "conv1_filters": 32,
+    "conv2_filters": 64,
+    "dense_neurons": 128,
+    "dropout_rate": 0.5,
+    "total_params": 225034
+  },
+  "hiperparametros": {
+    "epochs": 10,
+    "batch_size": 32,
+    "optimizer": "adam",
+    "loss": "sparse_categorical_crossentropy"
+  },
+  "metricas_treinamento": {
+    "final_loss": 0.05546731874346733,
+    "final_val_loss": 0.06661901623010635,
+    "final_train_accuracy": 0.9825000166893005,
+    "final_val_accuracy": 0.9758333563804626,
+    "overfitting_diff_acc": 0.006666660308837891,
+    "overfitting_diff_loss": 0.011151697486639023
+  },
+  "metricas_por_classe": {
+    "0": {
+      "precision": 0.9514563106796117,
+      "recall": 1.0,
+      "f1_score": 0.9751243781094527
+    },
+    "1": {
+      "precision": 0.9745762711864406,
+      "recall": 1.0,
+      "f1_score": 0.9871244635193133
+    },
+    "2": {
+      "precision": 0.9813084112149533,
+      "recall": 0.9813084112149533,
+      "f1_score": 0.9813084112149533
+    },
+    "3": {
+      "precision": 1.0,
+      "recall": 0.9883720930232558,
+      "f1_score": 0.9941520467836257
+    },
+    "4": {
+      "precision": 0.9770114942528736,
+      "recall": 1.0,
+      "f1_score": 0.9883720930232558
+    },
+    "5": {
+      "precision": 0.9879518072289156,
+      "recall": 0.9761904761904762,
+      "f1_score": 0.9820359281437125
+    },
+    "6": {
+      "precision": 0.9809523809523809,
+      "recall": 0.9716981132075472,
+      "f1_score": 0.976303317535545
+    },
+    "7": {
+      "precision": 0.9351851851851852,
+      "recall": 0.9711538461538461,
+      "f1_score": 0.9528301886792453
+    },
+    "8": {
+      "precision": 1.0,
+      "recall": 0.9469026548672567,
+      "f1_score": 0.9727272727272728
+    },
+    "9": {
+      "precision": 1.0,
+      "recall": 0.9509803921568627,
+      "f1_score": 0.9748743718592965
+    }
+  },
+  "data_teste": "2025-11-02"
+}

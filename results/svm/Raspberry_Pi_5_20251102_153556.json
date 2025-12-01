@@ -1,0 +1,50 @@
+{
+  "modelo": "SVM",
+  "hardware": "Raspberry Pi 5",
+  "dataset": "Iris",
+  "tarefa": "Classificação",
+  "metrica_principal": "Acurácia",
+  "valor_metrica": 0.9333333333333333,
+  "tempo_treino_s": 0.0017533302307128906,
+  "tempo_inferencia_ms": 0.3337860107421875,
+  "tempo_por_amostra_ms": 0.007417466905381944,
+  "throughput_amostras_s": 134816.91428571427,
+  "ram_mb": 1404.46875,
+  "ram_percent": 17.4,
+  "cpu_percent": 7.3,
+  "temp_antes_c": 51.25,
+  "temp_depois_c": 51.8,
+  "delta_temp_c": 0.5499999999999972,
+  "amostras_treino": 105,
+  "amostras_teste": 45,
+  "features": 4,
+  "classes": 3,
+  "kernel": "rbf",
+  "C": 1.0,
+  "support_vectors": [
+    6,
+    18,
+    16
+  ],
+  "total_support_vectors": 40,
+  "sv_ratio": 0.38095238095238093,
+  "erros_classificacao": 3,
+  "metricas_por_classe": {
+    "setosa": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "versicolor": {
+      "precision": 0.875,
+      "recall": 0.9333333333333333,
+      "f1_score": 0.9032258064516129
+    },
+    "virginica": {
+      "precision": 0.9285714285714286,
+      "recall": 0.8666666666666667,
+      "f1_score": 0.896551724137931
+    }
+  },
+  "data_teste": "2025-11-02"
+}

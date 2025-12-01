@@ -1,0 +1,22 @@
+{
+  "modelo": "MLP",
+  "dataset": "Wine Quality",
+  "hardware_conversao": "Raspberry Pi 5",
+  "tensorflow_version": "2.20.0",
+  "data_conversao": "2025-11-02 22:37:31",
+  "tempo_treinamento_s": 5.622836351394653,
+  "acuracia_tf": 0.9814814814814815,
+  "acuracia_tflite": 0.9814814814814815,
+  "total_parametros": 3075,
+  "tamanho_h5_mb": 0.0682830810546875,
+  "tamanho_tflite_mb": 0.00826263427734375,
+  "reducao_tamanho_percent": 87.89944134078212,
+  "max_diff_probabilidades": 0.0029427409172058105,
+  "predicoes_identicas": 54,
+  "predicoes_total": 54,
+  "arquivos": {
+    "modelo_h5": "saved_models/mlp_wine.h5",
+    "modelo_tflite": "saved_models/mlp_wine.tflite",
+    "scaler": "saved_models/mlp_wine_scaler.pkl"
+  }
+}
